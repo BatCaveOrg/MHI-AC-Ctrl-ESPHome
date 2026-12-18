@@ -29,7 +29,8 @@ private:
     float temperature_offset_{0.0};
     float minimum_temperature_{18.0f};
     float maximum_temperature_{30.0f};
-    float temperature_step_{0.5f};
+    float temperature_step_{0.5f};          // room (current) temperature display step
+    float target_temperature_step_{1.0f};   // setpoint step in Home Assistant: whole degrees
 
     ACPower power_;
     ACMode mode_;
